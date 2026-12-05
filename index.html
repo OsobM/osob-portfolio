@@ -4,7 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Osob Mohamed | Currently Working</title>
+
+    <script>
+        const url = new URL(window.location.href);
+        url.searchParams.delete("utm_source");
+        url.searchParams.delete("v");
+        window.history.replaceState({}, "", url);
+    </script>
 
     <style>
         body {
